@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omacolor</title>
+  <meta name="description" content="Omacolor — convertisseur de couleurs, style Omarchy.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wallpaper" aria-hidden="true"><img src="assets/bg.webp" alt="" class="wallpaper-img"><div class="wallpaper-overlay"></div></div>
+  <header class="topbar">
+    <div class="topbar-left"><img src="assets/omarchy.png" alt="Omarchy" class="logo-mark"><span class="site-name">omacolor</span></div>
+    <nav class="page-manager" aria-label="Pages">
+      <button class="ws active" data-page="home" data-index="1">1</button>
+      <button class="ws" data-page="desktop" data-index="2" title="Sommaire">2</button>
+    </nav>
+    <div class="topbar-right"><div class="theme-picker"><label class="theme-picker-label" for="theme-select" data-i18n="theme.label">thème</label><select id="theme-select" class="theme-select"><option value="tokyo-night">tokyo night</option></select></div></div>
+  </header>
+  <main class="desktop">
+    <section class="window" id="window">
+      <div class="window-bar"><div class="window-bar-left"><span class="window-dot"></span><span class="window-title"><span id="window-title-text">color picker</span></span></div><div class="window-bar-right"><span class="window-meta" id="window-meta">1 / 2</span></div></div>
+      <div class="window-body">
+        <article class="page active" id="page-home">
+          <div class="link-page">
+            <p class="clock-label" data-i18n="hero.kicker">hex · rgb · hsl</p>
+            <h1 class="hero-title" data-i18n-html="hero.title">Oma<span class="accent">color</span>.</h1>
+            <p class="page-lead hero-lead" data-i18n="hero.lead">Pick, convertis et copie tes couleurs. Simple, rapide, style Omarchy.</p>
+            <div class="panel" style="margin-bottom:18px">
+              <div class="field-row">
+                <div class="field"><label for="picker" data-i18n="label.picker">Couleur</label><input id="picker" type="color" value="#7aa2f7" style="width:100%;height:56px;border:1px solid var(--border);background:transparent;padding:4px;cursor:pointer"></div>
+                <div class="field"><label>Aperçu</label><div id="preview" style="height:56px;border:1px solid var(--border);background:#7aa2f7"></div></div>
+              </div>
+              <div class="field-row-3">
+                <div class="field"><label for="hex">HEX</label><div class="copy-row"><input class="input" id="hex" value="#7aa2f7"><button class="btn-secondary" data-copy="hex" data-i18n="btn.copy">Copier</button></div></div>
+                <div class="field"><label for="rgb">RGB</label><div class="copy-row"><input class="input" id="rgb" value="rgb(122, 162, 247)"><button class="btn-secondary" data-copy="rgb" data-i18n="btn.copy">Copier</button></div></div>
+                <div class="field"><label for="hsl">HSL</label><div class="copy-row"><input class="input" id="hsl" value="hsl(221, 89%, 72%)"><button class="btn-secondary" data-copy="hsl" data-i18n="btn.copy">Copier</button></div></div>
+              </div>
+            </div>
+            <div class="panel">
+              <div class="panel-title" data-i18n="palette">Palette</div>
+              <div id="palette" style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px"></div>
+            </div>
+            <p class="disclaimer" data-i18n="disclaimer">Omacolor — outil local, rien n’est envoyé.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="overview" id="overview" hidden>
+      <button class="overview-card" data-goto="home"><div class="overview-window"><div class="overview-bar"><span class="overview-dot"></span><span class="overview-title">color picker</span></div><div class="overview-body"><p class="overview-heading">Oma<span class="accent">color</span>.</p><p class="overview-text" data-i18n="ov.text">Convertisseur de couleurs.</p></div></div></button>
+      <div class="sites-dock"><p class="sites-dock-label">sites</p><div class="sites-grid">
+        <a class="site-card" href="../omaclock/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omaclock</span></div><div class="site-card-body"><p class="site-card-name">Omaclock</p><p class="site-card-desc">Horloge</p></div></a>
+        <a class="site-card" href="../omacalc/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omacalc</span></div><div class="site-card-body"><p class="site-card-name">Omacalc</p><p class="site-card-desc">Calculatrice</p></div></a>
+        <a class="site-card current" href="../omacolor/index.html"><div class="site-card-bar"><span class="overview-dot"></span><span class="overview-title">Omacolor</span></div><div class="site-card-body"><p class="site-card-name">Omacolor</p><p class="site-card-desc">Couleurs</p></div></a>
+      </div></div>
+    </section>
+  </main>
+  <script src="assets/themes.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
